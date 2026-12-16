@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><link rel="icon" href="Halen.jpg" /><title>Chelen OS</title
+  ><link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="control.css" />
+  <div id="desktop" inert>
+    <header>
+      <strong><svg id="flower" viewBox="-20 -20 40 40"></svg>Chelen OS</strong>
+      <div id="tools"></div>
+    </header>
+    <main>
+      <section>
+        <div id="clock"></div>
+        <div id="date"></div>
+        <div id="weather">Hanoi · Loading weather…</div>
+      </section>
+      <article id="chart">
+        <div class="label"><i data-icon="trending-up"></i> Music Trending</div>
+        <h1>Top 5 <em>K-pop</em></h1>
+        <small>Curated Selection</small>
+        <div id="songs"></div>
+      </article>
+      <article id="now">
+        <div class="label"><i data-icon="audio-lines"></i>Now Playing</div>
+        <div id="mini"></div>
+      </article>
+    </main>
+    <footer>
+      <div id="dock"></div>
+      <span id="count"></span>
+    </footer>
+    <div id="windowLayer"></div>
+    <div id="toast" role="status"></div>
+  </div>
+  <div id="login"></div>
+  <script src="tracks.js"></script>
+  <script src="icons.js"></script>
+  <script src="app.js"></script>
+  <script src="music.js"></script>
+  <script src="simulation.js"></script>
+  <script src="control.js"></script>
+</html>

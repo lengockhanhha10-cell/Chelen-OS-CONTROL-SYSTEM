@@ -1,0 +1,58 @@
+const tracks = [
+  [
+    "FLOWER",
+    "JISOO",
+    "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/cd/15/34cd150e-7899-64f3-01fc-689080e236a4/mzaf_4285912133873627236.plus.aac.p.m4a",
+    "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/61/13/1f/61131f6c-d12a-19cb-333c-9c34eec0f23e/23UMGIM29712.rgb.jpg/300x300bb.jpg",
+    "https://music.apple.com/us/album/flower/1679414586?i=1679414587&uo=4",
+  ],
+  [
+    "JUMP",
+    "BLACKPINK",
+    "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/e5/22/c0e5223b-b169-bd10-5673-78a4a50ee9b1/mzaf_14292064936326881473.plus.aac.p.m4a",
+    "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/5e/74/ee5e747e-52e5-458c-e850-0ed3d703b184/8809519880736.jpg/300x300bb.jpg",
+    "https://music.apple.com/us/album/jump/1824672650?i=1824672652&uo=4",
+  ],
+  [
+    "earthquake",
+    "JISOO",
+    "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/67/f5/7e67f531-f93e-c3ca-4fc4-10364af3fb53/mzaf_11459424258601137084.plus.aac.p.m4a",
+    "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/5e/4a/1c5e4a1b-96bf-9df9-d468-aeccc45e2e3e/093624833550.jpg/300x300bb.jpg",
+    "https://music.apple.com/us/album/earthquake/1794049581?i=1794049591&uo=4",
+  ],
+  [
+    "Pink Venom",
+    "BLACKPINK",
+    "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/b1/5f/adb15f40-9ec1-a74e-e089-9457c56f6b79/mzaf_11352619383618142718.plus.aac.p.m4a",
+    "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/72/48/88/72488832-558c-fcba-4aa0-03d88dc79eb3/22UMGIM87808.rgb.jpg/300x300bb.jpg",
+    "https://music.apple.com/us/album/pink-venom/1639174465?i=1639174482&uo=4",
+  ],
+  [
+    "Kill This Love",
+    "BLACKPINK",
+    "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/d1/92/22d1925f-3638-4cba-c638-7195b2778d5e/mzaf_15469869816076925795.plus.aac.p.m4a",
+    "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/2a/db/d62adbe1-6994-581c-b3b2-aeacafa35c1d/19UMGIM30819.rgb.jpg/300x300bb.jpg",
+    "https://music.apple.com/us/album/kill-this-love/1551479989?i=1551479992&uo=4",
+  ],
+  [
+    "All Eyes On Me",
+    "JISOO",
+    "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/76/de/5476deb1-d901-3d90-9b04-92739185df48/mzaf_7787427431220634229.plus.aac.p.m4a",
+    "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/61/13/1f/61131f6c-d12a-19cb-333c-9c34eec0f23e/23UMGIM29712.rgb.jpg/300x300bb.jpg",
+    "https://music.apple.com/us/album/all-eyes-on-me/1679414586?i=1679414588&uo=4",
+  ],
+  [
+    "DDU-DU DDU-DU",
+    "BLACKPINK",
+    "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/1e/1a/551e1aca-9847-6730-9c3f-3297ae3605b8/mzaf_5850823266050053080.plus.aac.p.m4a",
+    "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/5d/c3/5e5dc3a6-797b-dee5-9f51-2dcbf447c48e/19UMGIM05046.rgb.jpg/300x300bb.jpg",
+    "https://music.apple.com/us/album/ddu-du-ddu-du/1551479990?i=1551479993&uo=4",
+  ],
+  [
+    "Shut Down",
+    "BLACKPINK",
+    "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/5f/d9/eb5fd958-d797-3d95-912f-18770da58c69/mzaf_10202928076217579718.plus.aac.p.m4a",
+    "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/94/b6/96/94b696c4-63be-8196-cae6-1f81be0a4cbe/22UM1IM01017.rgb.jpg/300x300bb.jpg",
+    "https://music.apple.com/us/album/shut-down/1644440668?i=1644440674&uo=4",
+  ],
+];

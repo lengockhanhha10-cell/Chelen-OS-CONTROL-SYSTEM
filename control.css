@@ -1,0 +1,120 @@
+#runtime .rc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 335px), 1fr));
+  gap: 12px;
+}
+#runtime .rc-card {
+  --tone: #b7b4c8;
+  display: block;
+  min-width: 0;
+  margin: 0 0 14px;
+}
+#runtime [data-mode="normal"] {
+  --tone: #52e5a5;
+}
+#runtime [data-mode="warning"] {
+  --tone: #ffd166;
+}
+#runtime [data-mode="limit"] {
+  --tone: #ff647c;
+}
+#runtime .rc-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 750;
+}
+#runtime .rc-head button {
+  padding: 6px 13px;
+  font-size: 12px;
+}
+#runtime .rc-head b,
+#runtime .rc-head small {
+  margin-left: auto;
+  font-size: 12px;
+}
+#runtime .rc-head b {
+  color: #b7b4c8;
+}
+#runtime [data-mode="normal"] .rc-head b,
+#runtime [data-mode="warning"] .rc-head b,
+#runtime .rc-status,
+#runtime .rc-loop i,
+#runtime .rc-loop b {
+  color: var(--tone);
+}
+#runtime .rc-times {
+  display: flex;
+  justify-content: space-between;
+  margin: 14px 0 6px;
+  color: #d2cede;
+  font-size: 11px;
+}
+#runtime strong {
+  font-size: 21px;
+  color: white;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+#runtime progress {
+  display: block;
+  width: 100%;
+  height: 7px;
+  accent-color: var(--tone);
+  border: 0;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #ffffff17;
+}
+#runtime progress::-webkit-progress-bar {
+  background: transparent;
+}
+#runtime progress::-webkit-progress-value {
+  background: var(--tone);
+  transition: width 0.25s;
+}
+#runtime progress::-moz-progress-bar {
+  background: var(--tone);
+}
+#runtime .rc-loop {
+  margin: 14px 0 10px;
+  display: grid;
+  align-items: center;
+  text-align: center;
+  grid-template-columns: 1fr 5% 1.22fr 5% 1.15fr 5% 1.25fr;
+  font-size: 11px;
+}
+#runtime .rc-loop div {
+  padding: 7px 0;
+  background: #14142680;
+  border-radius: 9px;
+}
+#runtime .rc-loop b {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+}
+#runtime .rc-loop i {
+  font: 16px Arial;
+  opacity: 0.7;
+}
+#runtime .rc-status {
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+#runtime-log {
+  margin-top: 8px;
+  white-space: pre-wrap;
+  background: #100e2077;
+  border: var(--edge);
+  border-radius: 12px;
+  padding: 9px 12px;
+  height: 110px;
+  overflow: auto;
+  scrollbar-width: thin;
+  color: #dad4eb;
+  font:
+    12px/1.8 ui-monospace,
+    monospace;
+}
